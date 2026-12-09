@@ -1,0 +1,27 @@
+import js from '@eslint/js';
+
+export default [
+  {
+    ignores: [
+      'coverage/**',
+      'dist/**',
+      'fixtures/**',
+      'node_modules/**',
+      'reports/bootstrap/raw/**',
+    ],
+  },
+  js.configs.recommended,
+  {
+    files: ['**/*.mjs'],
+    languageOptions: {
+      ecmaVersion: 'latest',
+      sourceType: 'module',
+      globals: {
+        URL: 'readonly',
+      },
+    },
+    rules: {
+      'no-console': 'error',
+    },
+  },
+];
