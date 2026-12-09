@@ -35,4 +35,3 @@ No security support is claimed until its exact host, Node.js, OS, architecture, 
 ## License
 
 MIT. See `LICENSE`.
-# tono
